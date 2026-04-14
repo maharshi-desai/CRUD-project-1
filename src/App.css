@@ -1,0 +1,108 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #e0f2fe, #f8fafc);
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 650px;
+    margin: 50px auto;
+    padding: 25px;
+    border-radius: 16px;
+
+    background: rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15);
+}
+
+h1 {
+    text-align: center;
+    color: #1e293b;
+}
+
+input {
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    margin-right: 10px;
+    width: 60%;
+    background: rgba(255,255,255,0.7);
+}
+
+button {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-left: 5px;
+    font-weight: 500;
+    transition: 0.2s;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+.add-btn {
+    background: #22c55e;
+    color: white;
+}
+
+.edit-btn {
+    background: #3b82f6;
+    color: white;
+}
+
+.delete-btn {
+    background: #ef4444;
+    color: white;
+}
+
+.save-btn {
+    background: #f59e0b;
+    color: white;
+}
+
+.search-box {
+    width: 100%;
+    margin-top: 15px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+}
+
+li {
+    background: rgba(255,255,255,0.4);
+    backdrop-filter: blur(10px);
+
+    margin-bottom: 12px;
+    padding: 12px;
+    border-radius: 12px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.movie-title {
+    flex: 1;
+    margin-left: 10px;
+    color: #0f172a;
+}
+
+.watched {
+    text-decoration: line-through;
+    color: #64748b;
+}
+
+.checkbox {
+    transform: scale(1.3);
+    cursor: pointer;
+}
