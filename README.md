@@ -30,7 +30,7 @@ A modern and interactive Movie Watchlist application built using React. Users ca
 
 vite-project/
 │── src/
-│   ├── App2.jsx
+│   ├── App.jsx
 │   ├── MovieItem.jsx
 │   ├── App.css
 │── public/
@@ -41,10 +41,10 @@ vite-project/
 ## Installation & Setup
 
 1. Clone the repository:
-    git clone https://github.com/your-username/your-repo-name.git
+    git clone https://github.com/maharshi-desai/CRUD-project-1.git
 
 2. Navigate to the project::
-    cd your-repo-name
+    cd CRUD-project-1
 
 3. Install dependencies:
     npm install
